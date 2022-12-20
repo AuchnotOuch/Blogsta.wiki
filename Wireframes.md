@@ -13,7 +13,7 @@
 ![link](https://i.imgur.com/r2m2o6U.png)
 ## Edit or Delete a post
 * Edit and delete buttons:
-![edit-delete-buttons]()
+![edit-delete-buttons](https://i.imgur.com/OXhHZbO.png)
 * Edit:
 ![edit](https://i.imgur.com/IlBBPlf.png)
 * Delete: 
