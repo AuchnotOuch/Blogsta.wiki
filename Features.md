@@ -6,7 +6,6 @@
 # Posts
 * A logged in user can see all posts from people they follow and a user not logged in can see random posts from around the world.
 * A logged in user can create either a text, quote, picture, or link post.
-* A logged in user can reblog another users post.
 * A logged in user can edit a previous post.
 * A logged in user can delete a previous post.
 # Comments
@@ -27,3 +26,5 @@
 ## Messages
 * A logged in user can see all their private messages.
 * A logged in user can send a private message to another user. 
+## Reblog
+* A logged in user can reblog a different post and add text.
