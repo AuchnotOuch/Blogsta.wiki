@@ -19,6 +19,14 @@
 * Delete: 
 ![delete](https://i.imgur.com/YMKVfqJ.png)
 
+# Comments 
+## View Comments
+![comments](https://i.imgur.com/vfYE85f.png)
+## Add Comments
+![add-comments](https://i.imgur.com/2EAtw6F.png)
+## Edit or Delete Comment (edit option will be added on dropdown)
+![edit-delete-comments](https://i.imgur.com/TwdOE7V.png)
+
 
 
 
