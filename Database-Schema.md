@@ -1,0 +1,1 @@
+![database-schema](https://i.imgur.com/MnINCVN.png)
