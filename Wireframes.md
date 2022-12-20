@@ -1,6 +1,6 @@
 # Posts
 ## View all posts on landing page or dashboard page:
-* I won't be adding a For you dashboard option or a dashboard your tags unless I have time to implement them.
+* I won't be adding a For you dashboard option or a dashboard by your tags unless I have time to implement them.
 ![all posts](https://i.imgur.com/xfkQ2xk.png)
 ## Create a new text, video, quote, or link post:
 * For now I will only have 4 post options. I will add more in the future and also include adding tags if I have time implement bonus features:
