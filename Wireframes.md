@@ -4,7 +4,7 @@
 ## Create a new text, video, quote, or link post:
 ![new post](https://i.imgur.com/oJJUZtc.png)
 * Text:
-![text](https://i.imgur.com/Wd4zWcK.png
+![text](https://i.imgur.com/Wd4zWcK.png)
 * Photo:
 ![photo](https://i.imgur.com/gX0jkZu.png)
 * Quote:
