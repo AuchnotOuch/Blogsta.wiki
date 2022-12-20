@@ -5,7 +5,7 @@ Welcome to the Blogsta wiki!
 Overview of a user's experience using site features.
 ## [Database Schema](https://github.com/AuchnotOuch/Blogsta/wiki/Database-Schema)
 
-The design and structure of Al's BnB database.
+The design and structure of Blogsta's database.
 ## [Feature List](https://github.com/AuchnotOuch/Blogsta/wiki/Features)
 
 The different features the app provides to users.
