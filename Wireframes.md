@@ -7,7 +7,7 @@
 ![new post](https://i.imgur.com/oJJUZtc.png)
 * Text:
 ![text](https://i.imgur.com/Wd4zWcK.png)
-* Photo:
+* Photo (for now only allow image url):
 ![photo](https://i.imgur.com/gX0jkZu.png)
 * Quote:
 ![quote](https://i.imgur.com/fnHircn.png)
