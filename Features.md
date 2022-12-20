@@ -13,4 +13,16 @@
 * A logged in user can make a comment on a post.
 * A logged in user can edit a previous comment they have made.
 * A logged in user can delete a previous comment they have made.
-
+# Likes
+* Any user can see the number of likes for a post.
+* A logged in user can create a new like for a post.
+# Followers
+* A logged in user can see all the people they follow and all the people that follow them.
+* A logged in user can create a new following to another users blog.
+# BONUS
+## Tags
+* A logged in user can add a tag to their post.
+* Anyone can search for posts based on tags.
+## Messages
+* A logged in user can see all their private messages.
+* A logged in user can send a private message to another user. 
