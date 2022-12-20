@@ -1,4 +1,4 @@
-Welcome to the Bloggit wiki!
+Welcome to the Blogsta wiki!
 
 ## [User Stories](https://github.com/AuchnotOuch/Blogsta/wiki/User-Stories)
 
