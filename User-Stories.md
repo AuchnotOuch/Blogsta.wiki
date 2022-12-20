@@ -7,6 +7,11 @@
     * I can choose to create a text, image, quote, or link post.
       * So I can share my thoughts, ideas, and opinions to the world.
 
+* When I am a logged in user, I want to be able to reblog another post:
+  * When I'm on the `/reblog/:blogName/:postId` page:
+    * I can choose to reblog a post with additional text.
+      * So I can share a post with others that I found interesting.
+
 ### View Posts
 
 * When I'm a logged in user, I want to see posts from people I follow:
