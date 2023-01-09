@@ -11,8 +11,6 @@
 ![photo](https://i.imgur.com/gX0jkZu.png)
 * Quote:
 ![quote](https://i.imgur.com/fnHircn.png)
-* Link:
-![link](https://i.imgur.com/r2m2o6U.png)
 ## Edit or Delete a post
 * Edit and delete buttons:
 ![edit-delete-buttons](https://i.imgur.com/OXhHZbO.png)
